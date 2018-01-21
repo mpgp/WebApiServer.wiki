@@ -3,6 +3,6 @@
 - List of Controllers
   - [Account](https://github.com/mpgp/WebApiServer/wiki/Controller.Account)
     - [Authentication](https://github.com/mpgp/WebApiServer/wiki/Controller.Account#authentication)
-    - [CheckToken](https://github.com/mpgp/WebApiServer/wiki/Controller.CheckToken#checkToken)
+    - [CheckToken](https://github.com/mpgp/WebApiServer/wiki/Controller.CheckToken#checktoken)
     - [Register](https://github.com/mpgp/WebApiServer/wiki/Controller.Register#register)
 

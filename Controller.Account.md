@@ -1,8 +1,12 @@
-## Available actions
+# Available actions
 - [Authentication](#authentication)
 - [CheckToken](#checktoken)
 - [Register](#register)
+# Validation Errors
+- [Login](#login)
+- [Password](#password)
 ----
+## Available actions
 ### Authentication
   Returns json data about a user authentication.
 
@@ -24,7 +28,7 @@
  
 * **Error Response:**
 
-    **Content:** `{ errors: [ { code: "NOT_FOUND", message: "Incorrect login or password" } ] }`
+    **Content:** `{ errors: [ "LOGIN.NOT_FOUND" ] }`
 
 * **Sample Call:**
 
@@ -107,7 +111,7 @@
  
 * **Error Response:**
 
-    **Content:** `{ errors: [ { code: "ALREADY_EXISTS", message: "Login already exists" } ] }`
+    **Content:** `{ errors: [ "LOGIN.ALREADY_EXISTS" ] }`
 
 * **Sample Call:**
 
@@ -127,3 +131,14 @@
         .then((response) => response.text())
         .then((data) => console.log(data));
   ```
+----
+## Validation Errors
+### Login
+- LOGIN.REQUIRED - Login is required
+- LOGIN.MIN_LENGTH - Login must be a minimum of 3 characters
+- LOGIN.MAX_LENGTH - Login must be a maximum of 12 characters
+- LOGIN.REGEX - The Login can consist only of letters and numbers
+### Password
+- PASSWORD.REQUIRED - Password is required
+- PASSWORD.MIN_LENGTH - Password must be a minimum of 8 characters
+- PASSWORD.MAX_LENGTH - Password is too long

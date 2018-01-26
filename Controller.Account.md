@@ -24,7 +24,7 @@
 
 * **Success Response:**
 
-    **Content:** `{ authToken: "f5981hasdh1jas8912345" }`
+    **Content:** `{ data: { authToken: "f5981hasdh1jas8912345" } }`
  
 * **Error Response:**
 
@@ -66,11 +66,11 @@
 
 * **Success Response:**
 
-    **Content:** `{ status: 1 }`
+    **Content:** `{ data: { status: 1 } }`
  
 * **Error Response:**
 
-    **Content:** `{ status: 0 }`
+    **Content:** `{ data: { status: 0 } }`
 
 * **Sample Call:**
 
@@ -107,7 +107,7 @@
 
 * **Success Response:**
 
-    **Content:** `{ authToken: "f5981hasdh1jas8912345" }`
+    **Content:** `{ data: { authToken: "f5981hasdh1jas8912345" } }`
  
 * **Error Response:**
 

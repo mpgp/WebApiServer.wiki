@@ -2,9 +2,9 @@
 - [Authentication](#authentication)
 - [CheckToken](#checktoken)
 - [Register](#register)
-# Validation Errors
-- [Login](#login)
-- [Password](#password)
+# Error codes
+- [Validation codes](#validation-codes)
+- [Processing codes](#processing-codes )
 ----
 ## Available actions
 ### Authentication
@@ -132,13 +132,15 @@
         .then((data) => console.log(data));
   ```
 ----
-## Validation Errors
-### Login
-- LOGIN.REQUIRED - Login is required
-- LOGIN.MIN_LENGTH - Login must be a minimum of 3 characters
-- LOGIN.MAX_LENGTH - Login must be a maximum of 12 characters
-- LOGIN.REGEX - The Login can consist only of letters and numbers
-### Password
-- PASSWORD.REQUIRED - Password is required
-- PASSWORD.MIN_LENGTH - Password must be a minimum of 8 characters
-- PASSWORD.MAX_LENGTH - Password is too long
+## Error codes
+### Validation codes
+- "1" - Login is required
+- "2" - Login must be a minimum of 3 characters
+- "3" - Login must be a maximum of 12 characters
+- "4" - The Login can consist only of letters and numbers
+- "5" - Password is required
+- "6" - Password must be a minimum of 8 characters
+- "7" - Password is too long
+### Processing codes
+- "1000" - Login already exists
+- "1001" - Incorrect Login or Password

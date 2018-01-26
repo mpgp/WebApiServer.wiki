@@ -28,7 +28,7 @@
  
 * **Error Response:**
 
-    **Content:** `{ errors: [ "LOGIN.NOT_FOUND" ] }`
+    **Content:** `{ errors: [ "1001" ] }`
 
 * **Sample Call:**
 
@@ -111,7 +111,7 @@
  
 * **Error Response:**
 
-    **Content:** `{ errors: [ "LOGIN.ALREADY_EXISTS" ] }`
+    **Content:** `{ errors: [ "1000" ] }`
 
 * **Sample Call:**
 

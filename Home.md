@@ -8,4 +8,5 @@
   - [Server](https://github.com/mpgp/WebApiServer/wiki/Controller.Server)
     - [GetServers](https://github.com/mpgp/WebApiServer/wiki/Controller.Server#getservers)
     - [GetServer](https://github.com/mpgp/WebApiServer/wiki/Controller.Server#getserver)
-
+  - [User](https://github.com/mpgp/WebApiServer/wiki/Controller.User)
+    - [GetAvatar](https://github.com/mpgp/WebApiServer/wiki/Controller.User#getavatar)

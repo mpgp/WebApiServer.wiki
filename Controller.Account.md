@@ -24,7 +24,7 @@
 
 * **Success Response:**
 
-    **Content:** `{ data: { authToken: "f5981hasdh1jas8912345" } }`
+    **Content:** `{ data: { token: "f5981hasdh1jas8912345" } }`
  
 * **Error Response:**
 
@@ -107,7 +107,7 @@
 
 * **Success Response:**
 
-    **Content:** `{ data: { authToken: "f5981hasdh1jas8912345" } }`
+    **Content:** `{ data: { token: "f5981hasdh1jas8912345" } }`
  
 * **Error Response:**
 
